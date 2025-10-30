@@ -1,0 +1,316 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+/* Reset e Configurações Gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h2,
+p {
+  color: white !important;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #0a0f3c, #0b1e69);
+  color: white;
+  text-align: center;
+  scroll-behavior: smooth;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Conteúdo Principal */
+main {
+  flex: 1;
+  padding-top: 150px;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  height: 90px;
+  background-color: rgb(29, 29, 29);
+}
+
+.navbar-brand img {
+  display: flex;
+  align-items: center;
+  height: 80px !important;
+  width: 150px;
+  max-height: none !important;
+  margin: -10px 0;
+}
+
+.navbar-nav .nav-item {
+  margin-right: 10px;
+}
+
+.navbar-nav .nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #007bff;
+}
+
+/* Footer */
+footer {
+  background-color: rgb(12, 12, 12);
+  color: white;
+  width: 100%;
+  font-size: 14px;
+  text-align: center;
+  padding: 15px 0;
+  position: relative;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.footer-left,
+.footer-right {
+  width: 48%;
+}
+
+.footer-left h3,
+.footer-right h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-right p {
+  margin: 5px 0;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #1da1f2;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 10px;
+  border-top: 1px solid #333;
+  font-size: 12px;
+}
+
+/*Footer Search*/
+.footer-search-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.footer-search-left,
+.footer-search-right {
+  width: 48%;
+}
+
+.footer-search-left h3,
+.footer-search-right h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-search-right p {
+  margin: 5px 0;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #1da1f2;
+  text-decoration: none;
+}
+
+.social-icons a:hover {
+  text-decoration: underline;
+}
+
+.footer-search-bottom {
+  text-align: center;
+  padding-top: 10px;
+  border-top: 1px solid #333;
+  font-size: 12px;
+}
+
+/* Preloader */
+#preloader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #0a0f2c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.loader {
+  width: 50px;
+  height: 50px;
+  border: 5px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-out, visibility 0.5s ease-out;
+}
+
+.item-resumo {
+  border-radius: 3px;
+  padding: 15px;
+  margin: 20px auto;
+  text-align: left;
+  max-width: 700px;
+}
+
+.item-resumo img {
+  max-width: 200px;
+  height: auto;
+  border-radius: 6px;
+  float: left;
+  margin-right: 15px;
+}
+
+.obrigado-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #0e1a47;
+  color: white;
+  border-radius: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.obrigado-container img {
+  max-width: 180px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.obrigado-container h1 {
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.obrigado-container h2 {
+  color: #ffffff;
+  margin-top: 20px;
+}
+
+.produto {
+  margin: 25px 0;
+  border-bottom: 1px solid #ffffff33;
+  padding-bottom: 15px;
+}
+
+.produto:last-child {
+  border: none;
+}
+
+.btn-voltar {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: linear-gradient(45deg, #1e3a8a, #3b82f6);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-voltar:hover {
+  background: linear-gradient(45deg, #3b82f6, #1e3a8a);
+}
+
+.dados-cliente {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+  background-color: transparent;
+}
+
+.dados-cliente p {
+  margin-bottom: 4px; /* Reduz o espaçamento entre os parágrafos */
+}
+
+.financeiro {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+  background-color: transparent;
+}
+
+.financeiro p {
+  margin-bottom: 4px; /* Reduz o espaçamento entre os parágrafos */
+}
+
+
